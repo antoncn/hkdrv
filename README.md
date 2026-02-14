@@ -1,0 +1,1 @@
+This is a basic Windows kernel driver that currently features functions such as forced read/write operations on processes, process protection, process termination, memory allocation and deallocation, and forced file deletion. More features will be added in the future.
